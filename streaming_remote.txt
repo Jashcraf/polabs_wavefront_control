@@ -1,0 +1,7 @@
+To stream remotely, run
+
+python -m http.server 8000
+
+Then in web browser
+
+http://mueller.physics.ucsb.edu:8000
